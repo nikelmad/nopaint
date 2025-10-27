@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>удалениевмятин.бел</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="minilogo3.png">
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-container">
+            <div class="address">
+                <i class=""></i>
+                <span>г. Минск, Нововиленская 44</span>
+            </div>
+            <a class="logo"></i><span>Удалениевмятин</span>.бел</a>
+
+            <div class="header-contacts">
+
+                <a href="tel:+375293030708" class="contact-link phone" title="Позвонить">
+                    <span class="contact-icon"><i class="fas fa-phone"></i></span>
+                    <span class="contact-text">+375 29 303 07 08</span>
+                </a>
+                <a href="https://t.me/n0paint" class="contact-link telegram" target="_blank" title="Telegram">
+                    <span class="contact-icon"><i class="fab fa-telegram"></i></span>
+                    <span class="contact-text">Telegram</span>
+                </a>
+                <a href="viber://chat?number=%2B375293030708" class="contact-link viber" title="Viber">
+                    <span class="contact-icon"><i class="fab fa-viber"></i></span>
+                    <span class="contact-text">Viber</span>
+                </a>
+            </div>
+
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            <nav>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#advantages">Услуги</a></li>
+                    <li><a href="#cost">Оценка стоимости</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                    <li><a href="#" id="contactBtn">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главная секция -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h1>Беспокрасочное удаление вмятин на авто в Минске</h1>
+            <p>Восстановление кузова без покраски с сохранением заводского покрытия. Вернем вашему автомобилю идеальный
+                вид!</p>
+            <a href="#" class="btn" id="appointmentBtn">Записаться на ремонт</a>
+        </div>
+    </section>
+
+
+
+    <!-- Преимущества -->
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <h2>Услуги</h2>
+
+            <!-- Карусель -->
+            <div id="servicesCarousel" class="carousel slide" data-bs-ride="carousel">
+
+
+                <!-- Слайды -->
+                <div class="carousel-inner">
+                    <!-- Слайд 1 -->
+                    <div class="carousel-item active">
+                        <div class="advantage-card-single">
+                            <div class="advantage-icon"><i class="fas fa-car-crash"></i></div>
+                            <h3>Удаление градовых повреждений</h3>
+                            <p>Восстановление кузова после града без покраски с сохранением заводского ЛКП. Используем
+                                профессиональное оборудование для бескрасочного ремонта.</p>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 2 -->
+                    <div class="carousel-item">
+                        <div class="advantage-card-single">
+                            <div class="advantage-icon"><i class="fas fa-door-closed"></i></div>
+                            <h3>Устранение вмятин от дверей</h3>
+                            <p>Ремонт вмятин, полученных на парковках от дверей соседних автомобилей. Быстро и
+                                качественно вернем первоначальный вид.</p>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 3 -->
+                    <div class="carousel-item">
+                        <div class="advantage-card-single">
+                            <div class="advantage-icon"><i class="fas fa-tools"></i></div>
+                            <h3>Восстановление после мелких ДТП</h3>
+                            <p>Устранение последствий незначительных аварий без необходимости перекрашивать детали.
+                                Сохраняем заводское покрытие.</p>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 4 -->
+                    <div class="carousel-item">
+                        <div class="advantage-card-single">
+                            <div class="advantage-icon"><i class="fas fa-hammer"></i></div>
+                            <h3>Ремонт сложных вмятин</h3>
+                            <p>Работа с деформациями на ребрах жесткости и труднодоступных местах кузова.
+                                Специализируемся на сложных случаях.</p>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 5 -->
+                    <div class="carousel-item">
+                        <div class="advantage-card-single">
+                            <div class="advantage-icon"><i class="fas fa-bolt"></i></div>
+                            <h3>Срочный ремонт</h3>
+                            <p>Быстрое восстановление автомобиля для сохранения его товарного вида. Минимальные сроки
+                                при максимальном качестве.</p>
+                        </div>
+                    </div>
+
+                    <!-- Слайд 6 -->
+                    <div class="carousel-item">
+                        <div class="advantage-card-single">
+                            <div class="advantage-icon"><i class="fas fa-shield-alt"></i></div>
+                            <h3>Гарантия качества</h3>
+                            <p>Предоставляем гарантию на все виды выполненных работ. Доверяйте профессионалам с
+                                многолетним опытом.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Кнопки навигации -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#servicesCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Предыдущий</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#servicesCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Следующий</span>
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Оценка стоимости -->
+    <section class="cost" id="cost">
+        <div class="container">
+            <h2>От чего зависит стоимость?</h2>
+            <div class="cost-content">
+                <div class="cost-info">
+
+                    <p>Цена ремонта зависит от нескольких факторов, которые мастер оценивает при живом осмотре
+                        автомобиля:</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Размер и глубина вмятины</li>
+                        <li><i class="fas fa-check"></i> Местоположение повреждения</li>
+                        <li><i class="fas fa-check"></i> Доступность для ремонта</li>
+                        <li><i class="fas fa-check"></i> Количество повреждений</li>
+                    </ul>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Галерея -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2>Примеры наших работ</h2>
+            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="MyCollages (1).jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="MyCollages (6).jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="MyCollages (2).jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="MyCollages (3).jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="MyCollages (4).jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="MyCollages (5).jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="MyCollages.jpg" class="d-block w-100" alt="...">
+                    </div>
+                </div>
+
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Предыдущий</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Следующий</span>
+                </button>
+            </div>
+    </section>
+    <section class="about" id="about">
+        <div class="container">
+            <h2>О нашей технологии</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Технология устранения вмятин без покраски <span style="color: red;">Paintless Dent Repair – PDR
+                            или DOL- Dellen ohne Lackieren</span></p>
+                    <p>Такая технология позволяет удалить вмятины или другие небольшие повреждения кузова автомобиля без
+                        повреждения лакокрасочного покрытия пи помощи комплекса инструментов и определенной
+                        последовательности воздействий на его поверхность</p>
+                    <p>Мы специализируемся на удалении всех типов вмятин: градовых повреждений, вмятин от дверей на
+                        парковке, небольших ДТП.</p>
+                    <a href="#" class="btn btn-outline" id="learnMoreBtn">Узнать больше</a>
+                </div>
+                <div class="about-image">
+                    <img src="promo.jpg" alt="Технология удаления вмятин">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>NoPaint</h3>
+                    <p>Профессиональное беспокрасочное удаление вмятин на автомобилях любой марки и модели. Вернем
+                        вашему авто идеальный вид!</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/nopaint.by?igsh=bWZ6NjdrdmltZ3J1" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><a href="tel:+375293030708"><i class="fas fa-phone"></i> +375 29 303 07 08</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> г. Минск, Нововиленская 44</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Часы работы</h3>
+                    <ul>
+                        <li><i class="far fa-clock"></i> Пн-Пт: 9:00 - 18:00</li>
+                        <li><i class="far fa-clock"></i> Сб-Вс: Выходной</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>удалениевмятин.бел Все права защищены.</p>
+                
+                <div class="developed-links">
+                    
+                        
+                        <a href="https://www.instagram.com/nik.trukhan?igsh=MXdhZnl3NzI0cm82OA==" class="social-link">dev.<i class="fab fa-instagram"></i></a>
+                    </div>
+                
+
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Модальное окно для контактов -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Контакты</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h3>Телефон</h3>
+                        <a href="tel:+375293030708">+375 29 303 07 08</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Адрес</h3>
+                        <p>г. Минск, Нововиленская 44</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="far fa-clock"></i>
+                    <div>
+                        <h3>Часы работы</h3>
+                        <p>Пн-Пт: 9:00 - 18:00</p>
+                        <p>Сб-Вс: Выходной</p>
+                    </div>
+                </div>
+                <div class="contact-social">
+                    <h3>Свяжитесь с нами</h3>
+                    <div class="social-buttons">
+                        <a href="tel:+375293030708" class="social-btn phone">
+                            <i class="fas fa-phone"></i>
+                            Позвонить
+                        </a>
+                        <a href="https://t.me/n0paint" class="social-btn telegram" target="_blank">
+                            <i class="fab fa-telegram"></i>
+                            Telegram
+                        </a>
+                        <a href="viber://chat?number=%2B375293030708" class="social-btn viber">
+                            <i class="fab fa-viber"></i>
+                            Viber
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="map-container">
+                <h3>Мы находимся</h3><br>
+                <div class="map-placeholder">
+                    <p><small><iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2348.5382117714835!2d27.526950577016116!3d53.93994753014302!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46dbc59c313825cb%3A0xfc9fc541b28800b4!2z0YPQuy4g0J3QvtCy0L7QstC40LvQtdC90YHQutCw0Y8gNDQsINCc0LjQvdGB0LosINCc0LjQvdGB0LrQsNGPINC-0LHQu9Cw0YHRgtGM!5e0!3m2!1sru!2sby!4v1761379002547!5m2!1sru!2sby"
+                                width="374.5" height="220" style="border: 2px;;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe></small></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Модальное окно для записи -->
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Записаться на ремонт</h2>
+            <p>Выберите удобный способ связи:</p>
+            <div class="modal-buttons">
+                <a href="tel:+375293030708" class="social-btn phone">
+                    <i class="fas fa-phone"></i>
+                    Позвонить
+                </a>
+                <a href="https://t.me/n0paint" class="social-btn telegram" target="_blank">
+                    <i class="fab fa-telegram"></i>
+                    Telegram
+                </a>
+                <a href="viber://chat?number=%2B375293030708" class="social-btn viber">
+                    <i class="fab fa-viber"></i>
+                    Viber
+                </a>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
